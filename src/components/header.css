@@ -1,0 +1,100 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 300px;
+    background-color:white;
+    border-bottom: 1px solid #354ce348;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo img {
+    max-width: 150px;
+    height: auto;
+}
+
+.nav {
+    display: flex;
+    gap: 45px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 17px;
+}
+
+.nav a:hover {
+    color: #007bff;
+}
+
+
+/* --- Responsive Navbar --- */
+
+/* Tablette */
+@media (max-width: 1024px) {
+  .header {
+    padding: 0 80px;
+  }
+  .nav {
+    gap: 25px;
+  }
+  .nav a {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .header {
+    padding: 10px 20px;
+  }
+
+  /* Logo plus petit */
+  .logo img {
+    max-width: 120px;
+  }
+
+  /* Cacher les liens par défaut */
+  .nav {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background: white;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 0;
+    border-top: 1px solid #ddd;
+  }
+
+  /* Afficher le menu quand on ouvre */
+  .header.is-open .nav {
+    display: flex;
+  }
+
+  /* Bouton burger */
+  .menu-toggle {
+    display: block;
+    cursor: pointer;
+    width: 35px;
+    height: 35px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #fff;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+  }
+}
+
+/* Grand écran */
+@media (min-width: 769px) {
+  .menu-toggle {
+    display: none; /* cacher le burger sur desktop */
+  }
+}

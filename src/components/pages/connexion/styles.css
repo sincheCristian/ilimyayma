@@ -1,0 +1,126 @@
+body{
+    background-color: #ebf5f6;
+}
+.header-connexion{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 20px 0 0 20px;
+}
+.header-connexion img{
+    width: 180px;
+    height: 150px;
+    border-radius: 15%;
+    margin-top: 20px;
+}
+.header-connexion h4{
+    font-size: 20px;
+    color: #333;
+    margin: 10px 0 5px 0;
+}
+.header-connexion p{
+    font-size: 16px;
+    color: #666;
+    margin: 5px 0 0 0;
+}
+
+.alert-form img{
+    width: 50px;
+    height: 50px;
+}
+
+.form-connexion{
+    background-color: white;
+    border-radius: 12px;
+    padding: 35px ;
+    width:400px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin: 50px auto;
+    height: auto;
+    text-align: center;
+}
+.form-connexion h4{
+    margin: 10px 0;
+    color: #4b5563;
+}
+.form-connexion p{
+    font-size: 0.8em;
+    color: #39404a;
+    margin: 0px 10px 0px 0px;
+}
+.form-connexion input{
+    width: 90%;
+    padding: 15px 20px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+    background-color: #ffffff10;
+    font-size: 13px;
+    outline: none;
+}
+
+.form-connexion input:focus {
+    border-color: #00b3ff;        /* Couleur de bordure au focus */
+    box-shadow: 0 0 5px rgba(0,21,255,0.5); /* Légère lueur bleue */
+}
+
+.ligne-form{
+    text-align: left;
+    margin-top: 55px;
+}
+
+.form-connexion button {
+    background-color: #0015ff;       
+    padding: 12px 130px;              
+    margin-right: 38px;               
+    border: none;
+    color: #fff;                         
+    border-radius: 8px;               
+    font-size: 16px;                  
+    font-weight: 600;                 
+    cursor: pointer;                
+    transition: all 0.3s ease;  
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.form-connexion button:hover {
+    background-color: #0033ff;       
+    transform: translateY(-2px);      
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+
+.form-connexion button:active {
+    transform: translateY(0);         /*  à la position normale */
+    box-shadow: none;                 /* Supprimer l’ombre quand on clique */
+}
+
+.back{       
+    display: inline-block;     
+    padding: 8px 16px; 
+    background-color: #f5f5f557;
+    border: none;
+    color: #a48f8f;                         
+    border-radius: 8px;               
+    font-size: 16px;                                    
+    cursor: pointer; 
+    text-decoration: none; 
+    transition: all 0.3s ease;     
+}
+.back:hover {
+    background-color: #e0e0e02b;      
+    color: #333;                    
+    transform: translateY(-2px);  
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+} 
+.back:active {
+    transform: translateY(0);      
+    box-shadow: none;             
+}
+.back a{
+    text-decoration: none;
+    color: #30322f;
+}
